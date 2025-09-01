@@ -11,7 +11,7 @@ $GLOBALS['TL_DCA']['tl_content']['palettes']['piwik_setCustomVariable'] = '
   {type_legend},type;
   {piwik_legend},customVar_index,customVar_name,customVar_value,customVar_scope;
 ';
-
+$GLOBALS['TL_DCA']['tl_content']['palettes']['ab_test'] = '{type_legend},type;';
 // Fields
 $GLOBALS['TL_DCA']['tl_content']['fields']['customVar_index'] = array
 (

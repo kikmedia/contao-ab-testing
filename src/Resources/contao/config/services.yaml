@@ -1,0 +1,4 @@
+BastiBuck\AbTesting\Controller\ContentElement\AbTestContentElementController:
+    tags:
+     tags:
+            - { name: contao.content_element, category: miscellaneous, template: ce_ab_test }
